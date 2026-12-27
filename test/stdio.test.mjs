@@ -55,9 +55,9 @@ function run(env) {
   });
 }
 
-test('the snapshot holds the seven tools', () => {
-  assert.equal(SNAPSHOT_NAMES.length, 7);
-  assert.deepEqual(SNAPSHOT_NAMES, ['brands', 'list_cues', 'get_cue', 'draft_reply', 'mark_replied', 'skip_cue', 'weekly_report']);
+test('the snapshot holds the nine tools', () => {
+  assert.equal(SNAPSHOT_NAMES.length, 9);
+  assert.deepEqual(SNAPSHOT_NAMES, ['brands', 'list_cues', 'get_cue', 'draft_reply', 'mark_replied', 'skip_cue', 'weekly_report', 'book_launch', 'my_launches']);
   assert.match(SNAPSHOT.generatedAt, /^\d{4}-\d{2}-\d{2}T/);
 });
 

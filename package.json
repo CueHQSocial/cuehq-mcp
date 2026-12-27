@@ -1,7 +1,7 @@
 {
   "name": "cuehq-mcp",
   "mcpName": "social.cuehq/cuehq",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Run the CueHQ MCP server as a local command: a stdio bridge to https://www.cuehq.social/mcp for agents that start MCP servers themselves.",
   "license": "MIT",
   "type": "module",

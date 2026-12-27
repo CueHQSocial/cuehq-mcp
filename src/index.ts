@@ -28,7 +28,7 @@ import { serveStdio } from '@modelcontextprotocol/server/stdio';
 import { SNAPSHOT } from './snapshot.js';
 import { endpointFromEnv, URL_RULE } from './url-rule.js';
 
-const VERSION = '0.1.1';
+const VERSION = '0.1.2';
 const KEY_RE = /^cuehq_sk_[0-9A-Za-z]{32}$/;
 const AGENTS_URL = 'https://www.cuehq.social/agents';
 const KEY_MISSING = 'Set CUEHQ_API_KEY to a key from CueHQ settings, agents.';

@@ -3,7 +3,7 @@
   "name": "social.cuehq/cuehq",
   "title": "CueHQ",
   "description": "Live threads asking for what you sell, with reply drafts in your voice. CueHQ never posts.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "websiteUrl": "https://www.cuehq.social/agents",
   "repository": {
     "url": "https://github.com/cuehqsocial/cuehq-mcp",
@@ -27,7 +27,7 @@
     {
       "registryType": "npm",
       "identifier": "cuehq-mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       },

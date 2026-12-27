@@ -51,7 +51,7 @@ Node 20 or later.
 
 ## Tools
 
-The bridge adds no tools of its own. These are the seven tools of the CueHQ MCP server:
+The bridge adds no tools of its own. These are the nine tools of the CueHQ MCP server:
 
 - Your brands (`brands`): the brands on your account, with each one's plan, handles and how many sources it watches.
 - List cues (`list_cues`): a brand's cues, newest first, by tab (all, priority, mentions, competitors) and by status (surfaced, engaged, skipped).
@@ -60,6 +60,8 @@ The bridge adds no tools of its own. These are the seven tools of the CueHQ MCP 
 - Mark replied (`mark_replied`): logs the reply you posted yourself, so CueHQ can track how the thread grows.
 - Skip a cue (`skip_cue`): skips a cue so it leaves the deck.
 - Weekly report (`weekly_report`): this week next to last week for one brand.
+- Book a launch (`book_launch`): books your product on CueHQ Launches, the free launch board for founders.
+- My launches (`my_launches`): your launches, newest first, each with its state, its day and its links.
 
 ## Pricing
 
